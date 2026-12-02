@@ -1,0 +1,32 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Variables y secretos
+.env
+.env.*
+!.env.example
+
+# Bases de datos
+*.db
+*.sqlite3
+
+# Archivos de entrada y archivos descargados
+data/entrada.txt
+data/archive/
+data/downloads/
+
+# Resultados y registros
+logs/
+output/
+output_prueba/
+
+# Herramientas de pruebas
+.pytest_cache/
+.coverage
